@@ -35,9 +35,10 @@ plt.legend(title="Department")
 plt.grid(True, linestyle="--", alpha=0.5)
 
 plt.tight_layout()
-plt.show()
 plt.savefig("3_id_vs_salary_scatter.png")
+plt.show()
 plt.close()
+
 
 
 ## Line Chart: Monthly Sales (Jan to Jun)
